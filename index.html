@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+
+        <div class="sky"></div>
+
+        <div class="signal">
+            <img src="assets/logo.png" alt="bat signal">
+        </div>
+
+    </div>
+
+
+    <!-- NAVBAR -->
+    <nav class="navbar animate-top">
+
+        <div class="logo">Kiran Benny</div>
+
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-buttons" id="navButtons">
+            <button onclick="scrollToSection('about')">WHO AM I</button>
+
+            <button onclick="scrollToSection('skills')">MISSIONS</button>
+
+            <button onclick="scrollToSection('terminal')">BATCOMPUTER</button>
+            
+            <button onclick="scrollToSection('contact')">BAT-SIGNAL</button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <!-- TEXT -->
+        <div class="hero-text animate-left">
+
+            <h2>Hai,</h2>
+
+            <h1 class="name">
+                I am <span class="strike">Kiran Benny</span>
+            </h1>
+
+            <h1 class="batman">BATMAN</h1>
+
+        </div>
+
+
+        <!-- IMAGE -->
+        <div class="hero-image animate-right">
+
+            <img src="assets/bat.png" alt="batman">
+
+        </div>
+
+    </section>
+
+
+    <!-- SCROLL INDICATOR -->
+    <div class="scroll animate-fade" id="scrollBtn">
+        ↓ scroll
+    </div>
+    <div class="page2">
+        <section class="about" id="about">
+
+            <div class="about-container">
+
+                <!-- LEFT IMAGE -->
+                <div class="about-image animate-left">
+
+                    <img src="assets/good.png" alt="profile">
+
+                </div>
+
+
+                <!-- DIVIDER -->
+                <div class="divider"></div>
+
+
+                <!-- TEXT CONTENT -->
+                <div class="about-text">
+
+                    <h1>THE MAN BEHIND THE CODE</h1>
+
+                    <p>
+                        I'm Kiran Benny — a developer who builds experiences, not just websites.
+                    </p>
+
+                    <p>
+                        I craft responsive, user-focused applications that blend design and logic
+                        into one seamless story.
+                    </p>
+
+                    <p>
+                        From intuitive interfaces to structured backend systems,
+                        I enjoy working across the stack.
+                    </p>
+
+                    <p class="highlight">
+                        React, JavaScript, PHP, and MySQL.
+                    </p>
+
+                    <p>
+                        These are my tools — but curiosity is my real engine.
+                    </p>
+
+                    <p>
+                        I believe in clean code, meaningful design, and constant evolution.
+                        My mission? To build digital products that leave a mark.
+                    </p>
+
+                    <div class="signature">
+                        Kiran Benny
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+
+    <section class="skills">
+
+        <div class="board">
+
+            <img class="board-img" src="assets/cork.png" alt="Skill Board">
+
+
+            <!-- SKILL TITLE -->
+            <img class="board-title" src="assets/skill.png">
+
+
+            <!-- POLAROIDS -->
+            <img class="card html" src="assets/html.png">
+            <img class="card react" src="assets/react.png">
+            <img class="card js" src="assets/js.png">
+            <img class="card php" src="assets/php.png">
+            <img class="card mysql" src="assets/MySQL.png">
+            <img class="card lag" src="assets/lag.png">
+            <img class="card tools" src="assets/tools.png">
+            <img class="cards batpin" src="assets/batpin.png">
+            <img class="cards joker" src="assets/jokerpol.png">
+            <img class="cards jl" src="assets/jl.png">
+
+            <img class="batmobile" src="assets/batmobile1.png">
+            <img class="mug" src="assets/mug.png">
+            <img class="pen" src="assets/pen.png">
+
+        </div>
+
+    </section>
+    <section class="terminal-page" id="terminal">
+
+        <div class="terminal-window">
+
+            <div class="terminal-header">
+                BATCOMPUTER TERMINAL
+                <span class="status">ACCESS LEVEL: RESTRICTED</span>
+            </div>
+
+            <div id="terminal-output">
+
+                <p>Initializing Batcomputer...</p>
+                <p>Loading security protocols...</p>
+                <p>Security verification required.</p>
+                <p>Select difficulty level:</p>
+                <p>1 → Easy</p>
+                <p>2 → Medium</p>
+                <p>3 → Hard</p>
+
+            </div>
+
+            <div class="terminal-input-line">
+                <span class="prompt">></span>
+                <input id="terminal-input" autocomplete="off">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="contact-page" id="contact">
+        <div class="contact-container">
+            <h1 class="contact-title">SEND THE BAT-SIGNAL</h1>
+            <p class="contact-subtitle">Need my help? Light the signal.</p>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="input-group">
+                    <input type="text" id="senderName" name="name" required placeholder=" " autocomplete="off">
+                    <label for="senderName">YOUR NAME</label>
+                </div>
+                
+                <div class="input-group">
+                    <input type="email" id="senderEmail" name="email" required placeholder=" " autocomplete="off">
+                    <label for="senderEmail">YOUR EMAIL</label>
+                </div>
+                
+                <div class="input-group">
+                    <textarea id="senderMessage" name="message" rows="4" required placeholder=" "></textarea>
+                    <label for="senderMessage">MESSAGE</label>
+                </div>
+                
+                <button type="submit" class="submit-btn" id="summonBtn">LIGHT IT UP</button>
+            </form>
+            <div id="formStatus" class="form-status"></div>
+        </div>
+        
+        <!-- The Spotlight Animation Element -->
+        <div class="spotlight-container" id="spotlightContainer">
+            <div class="spotlight-beam"></div>
+            <img src="assets/logo.png" alt="Bat Signal Projection" class="spotlight-logo">
+        </div>
+    </section>
+
+    <div id="bat-transition"></div>
+    <audio id="jokerSound" src="assets/joker.mp3" preload="auto"></audio>
+    <audio id="batmanVoice" src="assets/vengence.mp3" preload="auto"></audio>
+    <audio id="accessSound" src="assets/access.mp3" preload="auto"></audio>
+    <audio id="batSound" src="assets/batflying.mp3" preload="auto"></audio>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/MotionPathPlugin.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
